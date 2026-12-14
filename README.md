@@ -1,4 +1,4 @@
-# Factory I/O Distribution Belt
+# Factory I/O Distribution Station
 
 [![Version](https://img.shields.io/github/v/tag/SyafiqAdam-03/FactoryIO-Distribution-Belt?label=version&color=0e8a16)](https://github.com/SyafiqAdam-03/FactoryIO-Distribution-Belt/tags)
 [![PLC](https://img.shields.io/badge/PLC-S7--1200-005B9F)](#)
