@@ -5,7 +5,7 @@
 [![TIA Portal](https://img.shields.io/badge/TIA%20Portal-V20-005B9F)](#)
 [![Factory I/O](https://img.shields.io/badge/Factory%20I%2FO-2.4.3-orange)](#)
 
-A simulated distribution belt plant controlled by a Siemens S7-1200 PLC and supervised through a View of Things web interface. The scene, the ladder program and the web page were built for the **BBN 32005 System Integration Designing** individual assignment at Universiti Tun Hussein Onn Malaysia.
+A simulated distribution belt plant controlled by a Siemens S7-1500 PLC and supervised through a View of Things web interface. The scene, the ladder program and the web page were built for the **BBN 32005 System Integration Designing** individual assignment at Universiti Tun Hussein Onn Malaysia.
 
 The plant moves packages from three loading stations onto a 6 m main belt and counts them at the end of the line. It supports manual jog, automatic batch running, fault detection with acknowledgment, and local or web control.
 
