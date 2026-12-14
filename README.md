@@ -30,7 +30,7 @@ A demonstration video and a project poster are planned for **v1.1**. Until then,
 
 ---
 
-## 🖥️ Visualization
+## 🖥️ View Of Things
 
 The Homepage shows the main station status (OFFLINE, STAND-BY, RUNNING), the status of SUB 1, SUB 2 and SUB 3, the item received and returned values, the batch size and the per-station item counts. Buttons provide START, STOP, AUTO and ACKNOWLEDGE, and a slider sets the batch size.
 
