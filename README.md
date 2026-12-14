@@ -1,7 +1,7 @@
 # Factory I/O Distribution Station
 
 [![Version](https://img.shields.io/github/v/tag/SyafiqAdam-03/FactoryIO-Distribution-Belt?label=version&color=0e8a16)](https://github.com/SyafiqAdam-03/FactoryIO-Distribution-Belt/tags)
-[![PLC](https://img.shields.io/badge/PLC-S7--1200-005B9F)](#)
+[![PLC](https://img.shields.io/badge/PLC-S7--1500-005B9F)](#)
 [![TIA Portal](https://img.shields.io/badge/TIA%20Portal-V20-005B9F)](#)
 [![Factory I/O](https://img.shields.io/badge/Factory%20I%2FO-2.4.3-orange)](#)
 
