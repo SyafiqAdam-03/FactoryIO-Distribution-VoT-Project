@@ -99,6 +99,18 @@ The Homepage shows the main station status (OFFLINE, STAND-BY, RUNNING), the sta
 
 ---
 
+## 🔧 Improvements Needed
+
+The discussion slide of the final presentation lists the improvements for the next version:
+
+- **Automatic defect separation:** divert a defective item automatically instead of reversing the main belt by hand with JOG L.
+- **Yield data:** calculate a success percentage and a lost-item count alongside the received and returned counters.
+- **Remote monitoring:** connect the station to an IoT platform through a SIMATIC IOT2050 for remote monitoring.
+
+The program records counts but does not calculate a success percentage or a lost-item count, and the reverse outputs of the station belts are declared but not used. These points are the priority for the next version.
+
+---
+
 ## 🧰 Requirements
 
 - **TIA Portal V20** (the project archive is `Assignment SEM5_2.0.zap20`)
@@ -125,6 +137,7 @@ The Homepage shows the main station status (OFFLINE, STAND-BY, RUNNING), the sta
 | `Assignment SEM5.factoryio` | Factory I/O scene |
 | `Assignment SEM5_2.0.zap20` | TIA Portal V20 project archive |
 | `BBN 32005 Individual Assignment Report (final).pdf` | Final report |
+| `BBN 32005 Individual Assignment Slides.pdf` | Final presentation slides |
 | `Docs/` | Scene, control panel and web interface screenshots |
 | `CHANGELOG.md` | Release history |
 
@@ -134,7 +147,7 @@ The Word source of the report is not included in this repository.
 
 ## 🗺️ Versioning
 
-The current release is **v1.1.0**, which contains the Factory I/O scene, the TIA Portal project, the View of Things interface, the report and the screenshots. Releases are tagged `vMAJOR.MINOR.PATCH`; the history is in [CHANGELOG.md](CHANGELOG.md).
+The current release is **v1.1.0**, which contains the Factory I/O scene, the TIA Portal project, the View of Things interface, the report, the presentation slides and the screenshots. Releases are tagged `vMAJOR.MINOR.PATCH`; the history is in [CHANGELOG.md](CHANGELOG.md).
 
 ---
 

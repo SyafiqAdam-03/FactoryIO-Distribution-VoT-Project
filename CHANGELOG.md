@@ -4,6 +4,11 @@ All notable changes to this project are recorded here. Releases follow `vMAJOR.M
 
 ## [1.1.0] - 2026-12-15
 
+### Added
+
+- Final presentation slides (`BBN 32005 Individual Assignment Slides.pdf`).
+- README section listing the improvements needed, taken from the discussion slide.
+
 ### Changed
 
 - Removed the planned demonstration video and project poster from the README and the release plan.
