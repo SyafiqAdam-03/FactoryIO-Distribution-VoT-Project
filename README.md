@@ -3,7 +3,7 @@
 [![Version](https://img.shields.io/github/v/tag/SyafiqAdam-03/FactoryIO-Distribution-VoT-Project?label=version&color=0e8a16)](https://github.com/SyafiqAdam-03/FactoryIO-Distribution-VoT-Project/tags)
 [![PLC](https://img.shields.io/badge/PLC-S7--1500-005B9F)](#)
 [![TIA Portal](https://img.shields.io/badge/TIA%20Portal-V20-005B9F)](#)
-[![Factory I/O](https://img.shields.io/badge/Factory%20I%2FO-2.4.3-orange)](#)
+[![Factory I/O](https://img.shields.io/badge/Factory%20I%2FO-2.5.10-orange)](#)
 
 A simulated distribution belt plant controlled by a Siemens S7-1500 PLC and supervised through a View of Things web interface. The scene, the ladder program and the web page were built for the **BBN 32005 System Integration Designing** individual assignment at Universiti Tun Hussein Onn Malaysia.
 
