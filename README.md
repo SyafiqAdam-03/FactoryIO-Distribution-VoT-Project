@@ -13,12 +13,6 @@ The plant moves packages from three loading stations onto a 6 m main belt and co
 
 ---
 
-## 🎬 Demo
-
-A demonstration video and a project poster are planned for **v1.1**. Until then, the screenshots below and the report PDF show the plant in operation.
-
----
-
 ## ⚙️ How It Works
 
 1. **Power-up:** the power selector energises the panel and the plant enters stand-by. The stack light shows red when off, yellow in stand-by and green while running.
@@ -140,9 +134,7 @@ The Word source of the report is not included in this repository.
 
 ## 🗺️ Versioning
 
-The current release is **v1.0.0**, which contains the Factory I/O scene, the TIA Portal project, the View of Things interface, the report and the screenshots.
-
-**v1.1** will add a demonstration video and a project poster. Releases are tagged `vMAJOR.MINOR.PATCH`; the history is in [CHANGELOG.md](CHANGELOG.md).
+The current release is **v1.1.0**, which contains the Factory I/O scene, the TIA Portal project, the View of Things interface, the report and the screenshots. Releases are tagged `vMAJOR.MINOR.PATCH`; the history is in [CHANGELOG.md](CHANGELOG.md).
 
 ---
 

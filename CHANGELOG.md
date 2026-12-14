@@ -2,6 +2,13 @@
 
 All notable changes to this project are recorded here. Releases follow `vMAJOR.MINOR.PATCH`.
 
+## [1.1.0] - 2026-12-15
+
+### Changed
+
+- Removed the planned demonstration video and project poster from the README and the release plan.
+- Updated the versioning section to describe the project as delivered.
+
 ## [1.0.0] - 2026-12-11
 
 ### Added
@@ -11,7 +18,3 @@ All notable changes to this project are recorded here. Releases follow `vMAJOR.M
 - Final report PDF covering the system overview, control logic, visualization and test results.
 - Screenshots of the scene, control panel and web interface in `Docs/`.
 - README with the I/O tables, control logic summary and run instructions.
-
-## Planned
-
-- **1.1.0** — demonstration video and project poster.
