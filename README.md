@@ -108,7 +108,7 @@ The Homepage shows the main station status (OFFLINE, STAND-BY, RUNNING), the sta
 ## 🧰 Requirements
 
 - **TIA Portal V20** (the project archive is `Assignment SEM5_2.0.zap20`)
-- **S7-PLCSIM** (or a physical S7-1200)
+- **S7-PLCSIM** (or a physical S7-1500)
 - **Factory I/O 2.4.3**
 
 ---
